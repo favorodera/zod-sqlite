@@ -7,16 +7,16 @@ allowBuilds:
   esbuild: true
 
 catalog:
-  '@favorodera/eslint-config': ^3.6.0
-  '@types/node': ^26.6.6
-  '@vitest/ui': 5.1.1
+  '@favorodera/eslint-config': ^3.6.1
+  '@types/node': ^26.6.11
+  '@vitest/ui': 5.1.2
   db0: ^0.4.2
   eslint: ^10.15.0
   'pkg-pr-new': ^0.0.94
   relizy: ^1.14.4
   tsdown: ^0.23.7
   typescript: ^6.0.3
-  vitest: ^5.1.1
+  vitest: ^5.1.2
   zod: ^4.6.7
   
 peerDependencyRules:
