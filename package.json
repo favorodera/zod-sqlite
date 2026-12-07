@@ -3,7 +3,7 @@
   "type": "module",
   "version": "1.0.5",
   "private": false,
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "description": "Generate type-safe SQLite table schemas from Zod validation schemas.",
   "author": "Favour Emeka <favorodera@gmail.com>",
   "license": "MIT",
@@ -36,7 +36,7 @@
     "access": "public"
   },
   "engines": {
-    "node": ">=26.13.1"
+    "node": ">=26.14.0"
   },
   "scripts": {
     "build": "tsdown",
