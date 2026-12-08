@@ -1,5 +1,45 @@
 # zod-sqlite
 
+## v1.0.6 [2026-12-08]
+
+[compare changes](https://github.com/favorodera/zod-sqlite/compare/v1.0.5...v1.0.6)
+
+### Bug Fixes
+
+- **config:** Rename styles key to style ([a41cf6e](https://github.com/favorodera/zod-sqlite/commit/a41cf6e))
+
+### Chores
+
+- **deps:** Update non-major dependencies ([747a46e](https://github.com/favorodera/zod-sqlite/commit/747a46e))
+- **deps:** Update non-major dependencies ([#40](https://github.com/favorodera/zod-sqlite/pull/40))
+- **deps:** Update non-major dependencies ([42ad9b5](https://github.com/favorodera/zod-sqlite/commit/42ad9b5))
+- **deps:** Update non-major dependencies ([#41](https://github.com/favorodera/zod-sqlite/pull/41))
+- **deps:** Update non-major dependencies ([55a9814](https://github.com/favorodera/zod-sqlite/commit/55a9814))
+- **deps:** Update non-major dependencies ([#42](https://github.com/favorodera/zod-sqlite/pull/42))
+- **deps:** Update non-major dependencies ([55cf0fd](https://github.com/favorodera/zod-sqlite/commit/55cf0fd))
+- **deps:** Update non-major dependencies ([#43](https://github.com/favorodera/zod-sqlite/pull/43))
+- **deps:** Update node.js to v26 ([de72d9f](https://github.com/favorodera/zod-sqlite/commit/de72d9f))
+- **deps:** Update node.js to v26 ([#45](https://github.com/favorodera/zod-sqlite/pull/45))
+- **deps:** Update dependency relizy to v2 ([877c5bd](https://github.com/favorodera/zod-sqlite/commit/877c5bd))
+- **config:** Update release configuration and repository templates ([dd28140](https://github.com/favorodera/zod-sqlite/commit/dd28140))
+
+  Update relizy configuration to include dependency commits and customize
+  changelog templates, alongside refreshed GitHub and VS Code templates.
+
+  - Add `includeDepsCommits` and custom templates in `relizy.config.ts`
+  - Simplify GitHub issue and pull request templates
+  - Clean up VS Code extension recommendations and dictionary words
+
+- **deps:** Update dependency relizy to v2 ([#44](https://github.com/favorodera/zod-sqlite/pull/44))
+- **deps:** Update non-major dependencies ([861a742](https://github.com/favorodera/zod-sqlite/commit/861a742))
+- **deps:** Update non-major dependencies ([#46](https://github.com/favorodera/zod-sqlite/pull/46))
+
+### ❤️ Contributors
+
+- Favour  Emeka <favorodera@gmail.com>
+- Favour Emeka <favorodera@gmail.com>
+
+
 ## v1.0.4...v1.0.5
 
 [compare changes](https://github.com/favorodera/zod-sqlite/compare/v1.0.4...v1.0.5)
