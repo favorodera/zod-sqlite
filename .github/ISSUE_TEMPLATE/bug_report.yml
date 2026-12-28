@@ -28,8 +28,8 @@ body:
     id: version
     attributes:
       label: Version
-      description: The package and version you use.
-      placeholder: 'e.g. zod-sqlite@x.y.z'
+      description: The package and version you use, plus your Zod version.
+      placeholder: 'e.g. zod-sqlite@x.y.z with Zod 4'
     validations:
       required: true
 
