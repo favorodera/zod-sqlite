@@ -33,9 +33,7 @@ export function formatCheckConstraint(name: string, schema: zod.$ZodType) {
     case 'enum': {
       const entries = definition.entries
       const values = Object.values(entries)
-      const quotedValues = values.map((value) => {
-        return `'${String(value).replaceAll('\'', '\'\'')}'`
-      }).join(', ')
+      const quotedValues = values.map((value) => `'${String(value).replaceAll('\'', '\'\'')}'`).join(', ')
       return `CHECK(${name} IN (${quotedValues}))`
     }
 
@@ -129,9 +127,7 @@ export function formatCheckConstraint(name: string, schema: zod.$ZodType) {
 
     case 'union': {
       const options = definition.options
-      const allAreLiterals = options.every((option) => {
-        return option._zod.def.type === 'literal'
-      })
+      const allAreLiterals = options.every((option) => option._zod.def.type === 'literal')
 
       if (!allAreLiterals) return
 

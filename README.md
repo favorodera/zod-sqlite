@@ -26,7 +26,7 @@ const posts = createTable({
   columns: [
     { name: 'id', schema: z.int() },
     { name: 'slug', schema: z.string().max(80), unique: true },
-    { name: 'status', schema: z.enum(['draft', 'published']).default('draft') },
+    { name: 'status', schema: z.enum([ 'draft', 'published' ]).default('draft') },
     { name: 'published_at', schema: z.iso.datetime().nullable() },
     {
       name: 'author_id',
@@ -35,11 +35,11 @@ const posts = createTable({
     },
   ],
   indexes: [
-    { columns: ['author_id'], name: 'idx_posts_author' },
-    { columns: ['published_at'], name: 'idx_posts_published', where: 'status = \'published\'' },
+    { columns: [ 'author_id' ], name: 'idx_posts_author' },
+    { columns: [ 'published_at' ], name: 'idx_posts_published', where: 'status = \'published\'' },
   ],
   name: 'posts',
-  primaryKeys: ['id'],
+  primaryKeys: [ 'id' ],
 })
 ```
 

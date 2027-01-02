@@ -34,15 +34,13 @@ describe('database Integration Tests', () => {
         columns: [
           {
             name: 'id',
-            schema: z.number().default(() => {
-              return Date.now()
-            }),
+            schema: z.number().default(() => Date.now()),
           },
           { name: 'name', schema: z.string().default('Favour Emeka') },
           { name: 'active', schema: z.boolean().default(true) },
         ],
         name: 'users',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
 
       await db.exec(table)
@@ -67,7 +65,7 @@ describe('database Integration Tests', () => {
           { name: 'name', schema: z.string() },
         ],
         name: 'products',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
 
       await db.exec(table)
@@ -122,7 +120,7 @@ describe('database Integration Tests', () => {
           { name: 'name', schema: z.string() },
         ],
         name: 'categories',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
       await db.exec(categoriesTable)
       await db.sql`INSERT INTO categories (id, name) VALUES (1, 'Electronics')`
@@ -144,7 +142,7 @@ describe('database Integration Tests', () => {
           },
         ],
         name: 'posts',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
 
       await db.exec(table)
@@ -177,7 +175,7 @@ describe('database Integration Tests', () => {
           },
         ],
         name: 'items',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
 
       await db.exec(table)
@@ -207,7 +205,7 @@ describe('database Integration Tests', () => {
           },
         ],
         name: 'articles',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
 
       await db.exec(table)
@@ -240,7 +238,7 @@ describe('database Integration Tests', () => {
           },
         ],
         name: 'listings',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
 
       await db.exec(table)
@@ -263,9 +261,9 @@ describe('database Integration Tests', () => {
           { name: 'email', schema: z.email() },
           { name: 'username', schema: z.string() },
         ],
-        indexes: [{ columns: ['email'], name: 'idx_accounts_email', unique: true }],
+        indexes: [ { columns: [ 'email' ], name: 'idx_accounts_email', unique: true } ],
         name: 'accounts',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
 
       await db.exec(table)
@@ -296,7 +294,7 @@ describe('database Integration Tests', () => {
           ], name: 'idx_orders_user_status' },
         ],
         name: 'orders',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
 
       await db.exec(table)
@@ -324,13 +322,13 @@ describe('database Integration Tests', () => {
         ],
         indexes: [
           {
-            columns: ['due_date'],
+            columns: [ 'due_date' ],
             name: 'idx_tasks_pending',
             where: 'status = \'pending\'',
           },
         ],
         name: 'tasks',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
 
       await db.exec(table)
@@ -361,7 +359,7 @@ describe('database Integration Tests', () => {
           ]) },
         ],
         name: 'employees',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
 
       await db.exec(table)
@@ -393,7 +391,7 @@ describe('database Integration Tests', () => {
           { name: 'code', schema: z.string(), unique: true },
         ],
         name: 'teams',
-        primaryKeys: ['id'],
+        primaryKeys: [ 'id' ],
       })
 
       await db.exec(table)

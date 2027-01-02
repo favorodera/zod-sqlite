@@ -12,7 +12,7 @@ describe('zod Schema Inference & Validation', () => {
           .optional() },
       ],
       name: 'users',
-      primaryKeys: ['id'],
+      primaryKeys: [ 'id' ],
     })
 
     // Valid data
@@ -40,7 +40,7 @@ describe('zod Schema Inference & Validation', () => {
         { name: 'active', schema: z.boolean() },
       ],
       name: 'items',
-      primaryKeys: ['id'],
+      primaryKeys: [ 'id' ],
     }
 
     // eslint-disable-next-line unused-imports/no-unused-vars

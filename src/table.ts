@@ -20,9 +20,7 @@ export function createTable<const TColumns extends readonly ColumnConfig<any, an
   const { columns, indexes, name, primaryKeys } = config
 
   // Build column definitions
-  const columnDefs = columns.map((column) => {
-    return buildColumnDefinition(column)
-  })
+  const columnDefs = columns.map((column) => buildColumnDefinition(column))
 
   // Build primary key constraint
   const primaryKeyConstraint = buildPrimaryKeyConstraint(primaryKeys)
