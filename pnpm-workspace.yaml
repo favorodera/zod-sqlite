@@ -1,3 +1,6 @@
+
+minimumReleaseAgeExclude:
+  - '@favorodera/eslint-config@7.1.0'
 shellEmulator: true
 
 trustPolicy: no-downgrade
@@ -7,7 +10,7 @@ allowBuilds:
   esbuild: true
 
 catalog:
-  '@favorodera/eslint-config': ^5.0.0
+  '@favorodera/eslint-config': ^7.1.0
   '@types/node': ^26.6.12
   '@vitest/ui': 5.1.2
   db0: ^0.4.2
@@ -23,3 +26,4 @@ peerDependencyRules:
   allowedVersions:
     typescript: '6'
     vite: '8'
+

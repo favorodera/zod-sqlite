@@ -7,6 +7,7 @@ export default defineConfig({
       'typescript/no-explicit-any': 'off',
     },
   },
+  vitest: true,
 })
   .append({
     files: [ 'package.json' ],
