@@ -9,9 +9,9 @@ describe('index Generation', () => {
         { name: 'id', schema: z.number() },
         { name: 'email', schema: z.email() },
       ],
-      indexes: [{ columns: ['email'], name: 'idx_email', unique: true }],
+      indexes: [ { columns: [ 'email' ], name: 'idx_email', unique: true } ],
       name: 'users',
-      primaryKeys: ['id'],
+      primaryKeys: [ 'id' ],
     })
 
     expect(indexes).toHaveLength(1)
@@ -26,13 +26,13 @@ describe('index Generation', () => {
       ],
       indexes: [
         {
-          columns: ['status'],
+          columns: [ 'status' ],
           name: 'idx_active_tasks',
           where: 'status = \'active\'',
         },
       ],
       name: 'tasks',
-      primaryKeys: ['id'],
+      primaryKeys: [ 'id' ],
     })
 
     expect(indexes[0]).toBe('CREATE INDEX idx_active_tasks ON tasks (status) WHERE status = \'active\';')

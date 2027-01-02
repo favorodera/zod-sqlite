@@ -7,9 +7,10 @@ export default defineConfig({
       'typescript/no-explicit-any': 'off',
     },
   },
+  vitest: true,
 })
   .append({
-    files: ['package.json'],
+    files: [ 'package.json' ],
     rules: {
       'jsonc/array-bracket-newline': 'off',
     },

@@ -167,12 +167,12 @@ export interface ColumnConfig<TName extends string = string, TSchema extends zod
  * }
  * ```
  */
-export type ForeignKeyAction
-  = | 'CASCADE'
-    | 'NO ACTION'
-    | 'RESTRICT'
-    | 'SET DEFAULT'
-    | 'SET NULL'
+export type ForeignKeyAction =
+  | 'CASCADE'
+  | 'NO ACTION'
+  | 'RESTRICT'
+  | 'SET DEFAULT'
+  | 'SET NULL'
 
 /**
  * Foreign key reference configuration.

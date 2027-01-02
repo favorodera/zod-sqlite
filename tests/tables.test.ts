@@ -10,7 +10,7 @@ describe('table Generation', () => {
         { name: 'email', schema: z.email() },
       ],
       name: 'users',
-      primaryKeys: ['id'],
+      primaryKeys: [ 'id' ],
     })
 
     expect(table).toBe(`CREATE TABLE users (
@@ -30,7 +30,7 @@ describe('table Generation', () => {
         { name: 'tags', schema: z.string().array(), unique: true },
       ],
       name: 'products',
-      primaryKeys: ['id'],
+      primaryKeys: [ 'id' ],
     })
 
     expect(table).toContain('CREATE TABLE products')
@@ -50,7 +50,7 @@ describe('table Generation', () => {
         { name: 'meta', schema: z.string().nullable() },
       ],
       name: 'logs',
-      primaryKeys: ['id'],
+      primaryKeys: [ 'id' ],
     })
 
     expect(table).toContain('message TEXT')
@@ -90,7 +90,7 @@ describe('table Generation', () => {
         },
       ],
       name: 'posts',
-      primaryKeys: ['id'],
+      primaryKeys: [ 'id' ],
     })
 
     expect(table).toContain('user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE')
